@@ -40,6 +40,7 @@ from src.routers import (
     regulatory_router,
     router_health_router,
     stocks_router,
+    studio_router,
 )
 from src.services.model_router import dispose_router, init_router
 
@@ -231,3 +232,4 @@ app.include_router(me_router, prefix=settings.API_PREFIX)
 # Debug router — actual access is gated inside the handler (404 in prod).
 # We mount unconditionally so the route table is consistent.
 app.include_router(router_health_router, prefix=settings.API_PREFIX)
+app.include_router(studio_router, prefix=settings.API_PREFIX)

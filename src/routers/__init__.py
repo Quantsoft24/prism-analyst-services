@@ -15,6 +15,7 @@ from src.routers.portfolio import router as portfolio_router
 from src.routers.regulatory import router as regulatory_router
 from src.routers.router_health import router as router_health_router
 from src.routers.stocks import router as stocks_router
+from src.routers.studio import router as studio_router
 
 __all__ = [
     "chat_router",
@@ -26,4 +27,5 @@ __all__ = [
     "me_router",
     "router_health_router",
     "stocks_router",
+    "studio_router",
 ]
