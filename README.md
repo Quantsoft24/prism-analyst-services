@@ -83,7 +83,7 @@ integration registry.
 | Primary DB | PostgreSQL (Neon dev/staging; AWS RDS / shared Postgres in prod) |
 | Investment DB (read-only) | PostgreSQL (AWS RDS) — Stock Dashboard, company resolver, portfolio data |
 | SEBI DB (read-only) | PostgreSQL — Regulatory Lens corpus |
-| Agent runtime | Google ADK 1.33+ (LlmAgent, FunctionTool, AgentTool, OpenAPIToolset, MCPToolset) |
+| Agent runtime | Google ADK 2.7+ (graph engine) — LlmAgent, FunctionTool, AgentTool, OpenAPIToolset, MCPToolset. Upgraded from 1.33; see [`../PRISM_ADK2_MIGRATION.md`](../PRISM_ADK2_MIGRATION.md) |
 | LLM routing | LiteLLM Router — multi-key + multi-model fallback (free + paid tiers) |
 | Auth | Provider-agnostic `Principal` (default Supabase JWT; swappable) + `config/access_policy.yml` |
 | Background work | `src.portfolio.worker` — durable backtest queue (`pb_backtests`) |

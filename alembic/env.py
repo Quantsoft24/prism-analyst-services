@@ -15,6 +15,7 @@ from sqlalchemy import engine_from_config, pool
 # Import the metadata from our models package — Alembic uses this for autogen.
 from src.config import settings
 from src.models import Base
+import src.studio.models  # noqa: F401  — register Studio tables on the shared Base
 
 config = context.config
 
